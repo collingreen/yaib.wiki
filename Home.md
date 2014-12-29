@@ -6,8 +6,8 @@ You can pretty much jump in anywhere and help -- Yaib needs testing (manual AND 
 ## Plugins
 Yaib uses a plugin system to provide functionality by reacting to various events and adding command handlers. Each plugin has access to configuration, its own settings, and optionally a database persistence layer provided using SQLAlchemy. Plugins can do pretty much anything - the list of available plugins below is always growing, and if what you need doesn't exist, you can create your own or request help.
 
-Coming Soon - List of Yaib Plugins
-
+### List of Yaib Plugins
+- [Countdown](https://github.com/collingreen/yaib_plugin_countdown) - Count down to the various stages of an event.
 
 ## Requesting a Feature/Plugin
 Need Yaib to do something new or a special plugin? Jump in #yaib on irc.afternet.org and talk about it.
