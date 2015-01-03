@@ -9,6 +9,7 @@ Yaib uses a plugin system to provide functionality by reacting to various events
 ### List of Yaib Plugins
 - [Logger](https://github.com/collingreen/yaib_plugin_logger) - Log chat activity to a database.
 - [Countdown](https://github.com/collingreen/yaib_plugin_countdown) - Count down to the various stages of an event.
+- [LeaveMessage](https://github.com/collingreen/yaib_plugin_leavemessage) - Leave messages for other users.
 
 ## Requesting a Feature/Plugin
 Need Yaib to do something new or a special plugin? Jump in #yaib on irc.afternet.org and talk about it.
